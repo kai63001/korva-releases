@@ -16,6 +16,7 @@
 <p align="center">
   <a href="https://korva.korsund.com/download/"><img src="https://img.shields.io/badge/Download_Korva-Free-D65F3D?style=for-the-badge&amp;logo=download&amp;logoColor=white" alt="Download Korva free"></a>
   <a href="https://github.com/kai63001/korva-releases/releases/latest"><img src="https://img.shields.io/github/v/release/kai63001/korva-releases?style=for-the-badge&amp;label=Latest&amp;color=315E52" alt="Latest Korva release"></a>
+  <a href="https://github.com/kai63001/korva-releases/releases"><img src="https://img.shields.io/github/downloads/kai63001/korva-releases/total?style=for-the-badge&amp;label=Downloads&amp;color=4A5568" alt="Total downloads"></a>
 </p>
 
 <p align="center">
@@ -76,6 +77,16 @@ The [download page](https://korva.korsund.com/download/) automatically recommend
 > [!NOTE]
 > Legacy Publisher layouts are undocumented and can be complex. Korva recovers the text and embedded images, then reflows them onto an editable page; intricate documents may need some layout cleanup after import.
 
+## Found a bug? Report it here
+
+This repository is the official home for Korva bug reports and feature requests — no account on any other platform needed, just GitHub.
+
+| 🐛 Something broke | 📂 A `.pub` file imports wrong | 💡 An idea for Korva |
+| :--- | :--- | :--- |
+| [Open a bug report](https://github.com/kai63001/korva-releases/issues/new?template=bug_report.yml) with steps to reproduce, your Korva version, and your OS. | [Open a `.pub` import issue](https://github.com/kai63001/korva-releases/issues/new?template=pub_import.yml) — sample files (zipped, non-private) are the most valuable thing you can share. | [Suggest a feature](https://github.com/kai63001/korva-releases/issues/new?template=feature_request.yml) and tell us the problem it would solve. |
+
+Before opening a new issue, please check the [existing issues](https://github.com/kai63001/korva-releases/issues) and make sure you're on the [latest release](https://github.com/kai63001/korva-releases/releases/latest).
+
 ## Official release channel
 
 This is Korva's public distribution repository. It hosts:
@@ -99,6 +110,7 @@ Korva's auto-update packages are cryptographically signed, but the platform inst
   <a href="https://korva.korsund.com/">Website</a> ·
   <a href="https://korva.korsund.com/download/">Download</a> ·
   <a href="https://github.com/kai63001/korva-releases/releases/latest">Latest release</a> ·
+  <a href="https://github.com/kai63001/korva-releases/issues/new/choose">Report a bug</a> ·
   <a href="https://korva.korsund.com/convert-pub-to-pdf/">Free PUB to PDF converter</a>
 </p>
 

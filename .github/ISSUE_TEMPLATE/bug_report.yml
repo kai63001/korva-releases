@@ -1,0 +1,107 @@
+name: 🐛 Bug report
+description: Something in the Korva desktop app is broken or behaves unexpectedly.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! 🙏
+        Please fill in as much as you can — it helps us reproduce and fix the problem faster.
+
+        > **Importing a `.pub` file that opens wrong or not at all?** Use the dedicated
+        > [**`.pub` import issue**](https://github.com/kai63001/korva-releases/issues/new?template=pub_import.yml) form instead.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug. What did you expect to happen instead?
+      placeholder: |
+        When I ... , Korva ...
+        I expected ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we make the bug happen on our machine?
+      placeholder: |
+        1. Open Korva
+        2. Click '...'
+        3. Scroll down to '...'
+        4. See error
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Korva version
+      description: "Shown in the app: **Menu → About Korva** (or on the [Releases page](https://github.com/kai63001/korva-releases/releases/latest))."
+      placeholder: "e.g. 1.2.3"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux (AppImage)
+        - Linux (.deb)
+        - Linux (.rpm)
+    validations:
+      required: true
+
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version
+      placeholder: "e.g. Windows 11 23H2, macOS 14.5, Ubuntu 24.04"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Only happened once
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or screen recording
+      description: Drag and drop images/videos here. A picture of the problem is worth a thousand words.
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error messages or logs
+      description: Paste any error text you saw. This will be formatted automatically as code.
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Final checklist
+      options:
+        - label: I'm using the [latest version](https://github.com/kai63001/korva-releases/releases/latest) of Korva (or the bug also happens there).
+          required: true
+        - label: I searched [existing issues](https://github.com/kai63001/korva-releases/issues) and this bug hasn't been reported yet.
+          required: true

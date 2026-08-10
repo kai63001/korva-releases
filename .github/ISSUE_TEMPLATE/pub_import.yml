@@ -1,0 +1,70 @@
+name: 📂 .pub import issue
+description: A Publisher file won't open, or looks wrong after importing into Korva.
+title: "[Import]: "
+labels: ["pub-import", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Legacy Publisher layouts are undocumented, so real-world `.pub` samples are the **single most useful thing**
+        you can give us to improve the importer. Thank you! 🙏
+
+  - type: dropdown
+    id: problem-type
+    attributes:
+      label: What goes wrong?
+      options:
+        - File won't open at all (error or crash)
+        - File opens, but text is missing or garbled
+        - File opens, but images are missing or broken
+        - File opens, but the layout looks wrong
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Describe the problem
+      description: What does the document look like in Korva vs. what it should look like? Screenshots of both help a lot.
+    validations:
+      required: true
+
+  - type: input
+    id: publisher-version
+    attributes:
+      label: Which Microsoft Publisher version created the file? (if known)
+      placeholder: "e.g. Publisher 2010, Publisher 98, unknown"
+    validations:
+      required: false
+
+  - type: textarea
+    id: sample-file
+    attributes:
+      label: Sample .pub file
+      description: |
+        If the file contains nothing private, please attach it here — zip it first (GitHub doesn't accept `.pub` directly).
+        ⚠️ **Attachments on this issue are public.** If the document is private, don't attach it; just say so and we'll
+        suggest a private way to share it, or you can reproduce the problem in a dummy file.
+      placeholder: Drag & drop a .zip containing the .pub file here, or write "file is private".
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Korva version
+      placeholder: "e.g. 1.2.3"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
