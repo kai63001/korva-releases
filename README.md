@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <strong>Free to open, edit &amp; export PDF</strong> &nbsp;·&nbsp; Works offline &nbsp;·&nbsp; No account &nbsp;·&nbsp; No subscription
+  <strong>Free to open and edit, first project free to export</strong> &nbsp;·&nbsp; Works offline &nbsp;·&nbsp; No account &nbsp;·&nbsp; No subscription
 </p>
 
 ---
@@ -43,7 +43,7 @@
 - **Private by default.** Import, editing, and PDF export happen on your computer — no document upload, cloud processing, or telemetry.
 - **Familiar without feeling dated.** A modern page editor with templates, inline text editing, picture tools, layers, mail merge, and master pages.
 - **One app across your computers.** The same workflow runs on Windows, macOS, and 64-bit Linux.
-- **Start free.** Opening, editing, and PDF export are free; an optional one-time Korva Pro licence unlocks editable project saves and repeat-work tools.
+- **Start free.** Open and edit any `.pub` file, and export your first project to PDF free, without a watermark. An optional one-time Korva Pro licence unlocks every other project, editable project saves and repeat-work tools.
 
 ## See it in action
 
