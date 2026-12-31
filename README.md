@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://korva.korsund.com/">
+  <a href="https://korvapress.com/">
     <img src="assets/korva-readme-hero.png" alt="Korva — keep your Publisher files printing" width="960">
   </a>
 </p>
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://korva.korsund.com/download/"><img src="https://img.shields.io/badge/Download_Korva-Free-D65F3D?style=for-the-badge&amp;logo=download&amp;logoColor=white" alt="Download Korva free"></a>
+  <a href="https://korvapress.com/download/"><img src="https://img.shields.io/badge/Download_Korva-Free-D65F3D?style=for-the-badge&amp;logo=download&amp;logoColor=white" alt="Download Korva free"></a>
   <a href="https://github.com/kai63001/korva-releases/releases/latest"><img src="https://img.shields.io/github/v/release/kai63001/korva-releases?style=for-the-badge&amp;label=Latest&amp;color=315E52" alt="Latest Korva release"></a>
   <a href="https://github.com/kai63001/korva-releases/releases"><img src="https://img.shields.io/github/downloads/kai63001/korva-releases/total?style=for-the-badge&amp;label=Downloads&amp;color=4A5568" alt="Total downloads"></a>
 </p>
@@ -68,11 +68,11 @@
 
 | Platform | Recommended download | Also available | Requirements |
 | :--- | :--- | :--- | :--- |
-| **Windows** | [Installer `.exe`](https://korva.korsund.com/download/) | `.msi` for managed installs | Windows 10+ |
-| **macOS** | [Universal `.dmg`](https://korva.korsund.com/download/) | Intel + Apple Silicon in one file | macOS 12+ |
-| **Linux** | [Portable `.AppImage`](https://korva.korsund.com/download/) | `.deb` and `.rpm` packages | 64-bit Linux |
+| **Windows** | [Installer `.exe`](https://korvapress.com/download/) | `.msi` for managed installs | Windows 10+ |
+| **macOS** | [Universal `.dmg`](https://korvapress.com/download/) | Intel + Apple Silicon in one file | macOS 12+ |
+| **Linux** | [Portable `.AppImage`](https://korvapress.com/download/) | `.deb` and `.rpm` packages | 64-bit Linux |
 
-The [download page](https://korva.korsund.com/download/) automatically recommends the right file and shows its SHA-256 checksum. You can also browse every build on the [GitHub Releases page](https://github.com/kai63001/korva-releases/releases/latest).
+The [download page](https://korvapress.com/download/) automatically recommends the right file and shows its SHA-256 checksum. You can also browse every build on the [GitHub Releases page](https://github.com/kai63001/korva-releases/releases/latest).
 
 > [!NOTE]
 > Legacy Publisher layouts are undocumented and can be complex. Korva recovers the text and embedded images, then reflows them onto an editable page; intricate documents may need some layout cleanup after import.
@@ -95,23 +95,23 @@ This is Korva's public distribution repository. It hosts:
 - release history and SHA-256 asset digests; and
 - Tauri updater metadata and signatures in `latest.json`.
 
-The application source repository is private. For product information, help, and the browser-based PUB-to-PDF converter, visit [korva.korsund.com](https://korva.korsund.com/).
+The application source repository is private. For product information, help, and the browser-based PUB-to-PDF converter, visit [korvapress.com](https://korvapress.com/).
 
 <details>
 <summary><strong>First launch on macOS or Windows</strong></summary>
 
-Korva's auto-update packages are cryptographically signed, but the platform installers are not yet notarized by Apple or signed with a Microsoft developer certificate. Your system may therefore show a one-time first-launch prompt. Follow the short [macOS and Windows instructions](https://korva.korsund.com/download/#firstrun), then Korva will open normally.
+Korva's auto-update packages are cryptographically signed, but the platform installers are not yet notarized by Apple or signed with a Microsoft developer certificate. Your system may therefore show a one-time first-launch prompt. Follow the short [macOS and Windows instructions](https://korvapress.com/download/#firstrun), then Korva will open normally.
 
 </details>
 
 ---
 
 <p align="center">
-  <a href="https://korva.korsund.com/">Website</a> ·
-  <a href="https://korva.korsund.com/download/">Download</a> ·
+  <a href="https://korvapress.com/">Website</a> ·
+  <a href="https://korvapress.com/download/">Download</a> ·
   <a href="https://github.com/kai63001/korva-releases/releases/latest">Latest release</a> ·
   <a href="https://github.com/kai63001/korva-releases/issues/new/choose">Report a bug</a> ·
-  <a href="https://korva.korsund.com/convert-pub-to-pdf/">Free PUB to PDF converter</a>
+  <a href="https://korvapress.com/convert-pub-to-pdf/">Free PUB to PDF converter</a>
 </p>
 
 <p align="center"><sub>Korva is an independent product and is not affiliated with, authorised by, or endorsed by Microsoft. Microsoft and Microsoft Publisher are trademarks of Microsoft Corporation, referenced only to describe <code>.pub</code> file compatibility.</sub></p>

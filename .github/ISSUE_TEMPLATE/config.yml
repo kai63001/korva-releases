@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: 📖 Korva website & help
-    url: https://korva.korsund.com/
+    url: https://korvapress.com/
     about: Product information, download help, and the free browser-based PUB-to-PDF converter.
   - name: ⬇️ Download the latest version
-    url: https://korva.korsund.com/download/
+    url: https://korvapress.com/download/
     about: Before reporting a bug, please check whether it still happens on the latest release.
